@@ -4,17 +4,33 @@
 
 Prain Global에서 내부 운영과 업무 자동화를 담당하고 있습니다. 반복 업무와 복잡한 문서를 실제로 사용할 수 있는 시스템으로 바꾸고, 기능 구현에서 끝내지 않고 사용자가 쉽게 쓰고 운영할 수 있는 상태까지 다듬는 것을 중요하게 생각합니다.
 
-## Open Source
+## Libraries
 
 - **[rxls](https://github.com/HyunjoJung/rxls)**: `.xls`, `.xlsx`, `.xlsb`, `.ods`를 읽고 `.xlsx`/`.xlsm`을 작성·편집하는 Rust 라이브러리와 CLI. [crates.io](https://crates.io/crates/rxls) · [docs.rs](https://docs.rs/rxls)
 - **[rwml](https://github.com/HyunjoJung/rwml)**: `.doc`, `.docx`를 읽고 `.docx`를 작성하며 PDF로 렌더링하는 Rust 라이브러리. [crates.io](https://crates.io/crates/rwml) · [docs.rs](https://docs.rs/rwml)
-- **[cardmaker](https://github.com/HyunjoJung/cardmaker)**: Excel 직원정보를 PowerPoint 명함 템플릿과 QR vCard로 변환하는 stateless 웹 도구.
+
+## Tools
+
+| 프로젝트 | 용도 |
+| --- | --- |
+| [sheetbrief](https://github.com/HyunjoJung/sheetbrief) | 스프레드시트의 근거와 연결된 의사결정 브리프 생성 |
+| [sheetlink](https://github.com/HyunjoJung/sheetlink) | Excel 파일의 하이퍼링크 추출·병합 |
+| [cardmaker](https://github.com/HyunjoJung/cardmaker) | Excel 직원정보를 PowerPoint 명함과 QR vCard로 변환 |
+| [opendataloader-pdf-native](https://github.com/HyunjoJung/opendataloader-pdf-native) | opendataloader-pdf CLI의 비공식 GraalVM 네이티브 빌드 |
 
 ## Products
 
 - **[kr-bid](https://kr-bid.com)**: 나라장터 공고·첨부문서·낙찰 이력을 검색하고 분석하는 공공조달 서비스.
 - **[SafetyEye](https://safetyeye.hyunjo.uk)**: 모바일 기기의 온디바이스 AI로 산업현장 위험을 감지하고 안전 문서를 만드는 서비스.
 - **[worlabel](https://github.com/HyunjoJung/worlabel)**: 대규모 이미지 업로드와 AI 선 라벨링을 지원하는 웹 도구. 10,000장 업로드 시간을 18분에서 1분 30초로 단축.
+
+## Repository Guide
+
+용도별로 저장소를 찾아볼 수 있습니다. 보관본은 별도 목록으로 구분했습니다.
+
+[라이브러리](https://github.com/search?q=user%3AHyunjoJung+topic%3Alibrary+archived%3Afalse&type=repositories) · [서비스와 앱](https://github.com/search?q=user%3AHyunjoJung+topic%3Aservice+archived%3Afalse&type=repositories) · [공모전과 해커톤](https://github.com/search?q=user%3AHyunjoJung+topic%3Acompetition+archived%3Afalse&type=repositories) · [업무 도구](https://github.com/search?q=user%3AHyunjoJung+topic%3Awork+archived%3Afalse&type=repositories) · [학습](https://github.com/search?q=user%3AHyunjoJung+topic%3Alearning+archived%3Afalse&type=repositories) · [연구와 실험](https://github.com/search?q=user%3AHyunjoJung+topic%3Aresearch+archived%3Afalse&type=repositories) · [문서](https://github.com/search?q=user%3AHyunjoJung+topic%3Adocumentation+archived%3Afalse&type=repositories) · [참고 자료](https://github.com/search?q=user%3AHyunjoJung+topic%3Areference+archived%3Afalse&type=repositories)
+
+[보관된 프로젝트](https://github.com/search?q=user%3AHyunjoJung+archived%3Atrue&type=repositories)
 
 ## Recognition
 
