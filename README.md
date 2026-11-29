@@ -22,6 +22,7 @@ Prain Global에서 내부 운영과 업무 자동화를 담당하고 있습니�
 
 - **[SafetyEye](https://safetyeye.hyunjo.uk)**: 모바일 기기의 온디바이스 AI로 산업현장 위험을 감지하고 안전 문서를 만드는 서비스.
 - **[worlabel](https://github.com/HyunjoJung/worlabel)**: 대규모 이미지 업로드와 AI 선 라벨링을 지원하는 웹 도구. 10,000장 업로드 시간을 18분에서 1분 30초로 단축.
+- **kr-bid**: 나라장터 공고·첨부문서·낙찰 이력을 검색하고 분석하는 공공조달 서비스. 운영을 종료하고 개편을 진행 중입니다.
 
 ## Repository Guide
 
