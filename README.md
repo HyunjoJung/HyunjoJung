@@ -13,7 +13,6 @@ Prain Global에서 내부 운영과 업무 자동화를 담당하고 있습니�
 
 | 프로젝트 | 용도 |
 | --- | --- |
-| [sheetbrief](https://github.com/HyunjoJung/sheetbrief) | 스프레드시트의 근거와 연결된 의사결정 브리프 생성 |
 | [sheetlink](https://github.com/HyunjoJung/sheetlink) | Excel 파일의 하이퍼링크 추출·병합 |
 | [cardmaker](https://github.com/HyunjoJung/cardmaker) | Excel 직원정보를 PowerPoint 명함과 QR vCard로 변환 |
 | [opendataloader-pdf-native](https://github.com/HyunjoJung/opendataloader-pdf-native) | opendataloader-pdf CLI의 비공식 GraalVM 네이티브 빌드 |
