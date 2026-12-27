@@ -24,7 +24,7 @@ I work on internal operations and automation at **Prain Global**, turning repeti
 - **Encouragement Award** — 5th Labor & Employment Public Data/AI Competition (COMWEL)
 - **Excellence Award** — 2026 Tourism Data Utilization Competition, Generative AI Prompt Track (Korea Tourism Organization)
 - **Distinguished Graduate Award** — Samsung Software Academy For Youth (SSAFY) (Daejeon Regional Employment & Labor Office)
-- **1× Grand Excellence · 3× Excellence Project Awards, 1st-Semester Academic Excellence Award** — SSAFY
+- **4× Project Awards** (1× Grand Excellence, 3× Excellence) & **1st-Semester Academic Excellence Award** — SSAFY
 
 ## Publications
 
