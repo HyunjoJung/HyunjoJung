@@ -1,15 +1,12 @@
-![Hyunjo Jung — Native Rust document libraries, AI automation, Backend systems](./assets/banner.png)
+![Hyunjo Jung — AI automation, Backend systems, Document tooling](./assets/banner.png)
 
 <p align="left">
-  <a href="https://github.com/HyunjoJung/rxls"><img src="https://img.shields.io/github/stars/HyunjoJung/rxls?style=flat-square&logo=github&label=rxls%20stars&color=38bdf8" alt="rxls stars" /></a>
-  <a href="https://crates.io/crates/rxls"><img src="https://img.shields.io/crates/d/rxls?style=flat-square&logo=rust&label=rxls%20downloads&color=fb923c" alt="rxls downloads" /></a>
-  <a href="https://github.com/HyunjoJung/rwml"><img src="https://img.shields.io/github/stars/HyunjoJung/rwml?style=flat-square&logo=github&label=rwml%20stars&color=38bdf8" alt="rwml stars" /></a>
-  <a href="https://crates.io/crates/rwml"><img src="https://img.shields.io/crates/d/rwml?style=flat-square&logo=rust&label=rwml%20downloads&color=fb923c" alt="rwml downloads" /></a>
   <a href="https://chaenggim.me"><img src="https://img.shields.io/badge/live-chaenggim.me-2dd4bf?style=flat-square" alt="chaenggim.me" /></a>
   <a href="https://www.linkedin.com/in/%ED%98%84%EC%A1%B0-%EC%A0%95-48bb193a9/"><img src="https://img.shields.io/badge/LinkedIn-Hyunjo%20Jung-0a66c2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://solved.ac/profile/mrjung0987"><img src="https://img.shields.io/badge/solved.ac-mrjung0987-17ce3a?style=flat-square" alt="solved.ac" /></a>
 </p>
 
-**Software engineer building native document libraries, practical AI automation, and reliable backend systems.**
+**Software engineer building AI automation, backend systems, and document tooling.**
 
 I work on internal operations and automation at **Prain Global**, turning repetitive workflows and complex office documents into software people can actually run and maintain.
 
