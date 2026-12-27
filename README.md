@@ -13,8 +13,9 @@ I work on internal operations and automation at **Prain Global**, turning repeti
 
 - **[edwardkim/rhwp](https://github.com/edwardkim/rhwp)** — Fixed cell-span loop bounds and grid allocation sizing in `Table::rebuild_grid_with_storage` to prevent overflow across merged rows and wasteful sparse-table allocations. (PR [#10903](https://github.com/edwardkim/rhwp/pull/10903) → cherry-picked in [#10981](https://github.com/edwardkim/rhwp/pull/10981) · [`1864b27`](https://github.com/edwardkim/rhwp/commit/1864b27aa89741e1130bec24301c335c2f0ca8db))
 
-## Selected Tools
+## Products & Tools
 
+- **[chaenggim](https://chaenggim.me)** — AI agent for Korean public housing (LH/SH): parses notice PDFs, checks eligibility, tracks alerts, and prepares application drafts.
 - **[opendataloader-pdf-native](https://github.com/HyunjoJung/opendataloader-pdf-native)** — Unofficial JVM-free GraalVM native-image build of the `opendataloader-pdf` CLI.
 - **[worlabel](https://github.com/HyunjoJung/worlabel)** — Web-based image auto-labeling tool; cut 10,000-image upload time from 18 min to 1 min 30 sec.
 
@@ -27,6 +28,7 @@ I work on internal operations and automation at **Prain Global**, turning repeti
 - **Encouragement Award** — 5th Labor & Employment Public Data/AI Competition (COMWEL)
 - **Distinguished Graduate Award** — Samsung Software Academy For Youth (SSAFY) 11th Cohort (Daejeon Regional Employment & Labor Office)
 - **4× Project Awards** (1× Grand Excellence, 3× Excellence) & **1st-Semester Academic Excellence Award** — SSAFY
+- **Selected (Round 1)** — 2026 Modoo Startup (2nd Cohort, SeoulTech)
 
 ## Publications
 
