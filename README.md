@@ -24,7 +24,6 @@ I work on internal operations and automation at **Prain Global**, turning repeti
 - **Director's Award (Distinguished Graduate)** — Gwangju Information & Culture Industry Promotion Agency (GICON), Honam ICT Innovation Square (Nov 2026)
 - **Excellence Award** — 2026 Public Procurement Data & AI Startup Competition (Public Procurement Service)
 - **Excellence Award** — 2026 Tourism Data Utilization Competition, Generative AI Prompt Track (Korea Tourism Organization)
-- **Encouragement Award** — 2026 Marine Ecosystem Change Response Competition (Nov 2026)
 - **Encouragement Award** — 5th Labor & Employment Public Data/AI Competition (COMWEL)
 - **Distinguished Graduate Award** — Samsung Software Academy For Youth (SSAFY) 11th Cohort (Daejeon Regional Employment & Labor Office)
 - **4× Project Awards** (1× Grand Excellence, 3× Excellence) & **1st-Semester Academic Excellence Award** — SSAFY
